@@ -1,0 +1,26 @@
+#w1, #w2 {
+    width: 400px;
+    height: 100%;
+    padding: 2rem 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+#w1 > .choose {
+    flex-shrink: 0;
+}
+
+#w1 > .todo {
+    flex: 1 1 0;
+    min-height: 0;
+    height: auto;
+}
+
+.toastify-success {
+    background: linear-gradient(to right, #00b09b, #96c93d);
+}
+
+.toastify-error {
+    background: linear-gradient(to right, #f44336, #e74c3c);
+}

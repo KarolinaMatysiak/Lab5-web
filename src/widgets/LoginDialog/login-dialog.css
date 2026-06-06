@@ -1,0 +1,68 @@
+.login-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.login-dialog-overlay.hidden {
+  display: none;
+}
+
+.login-dialog {
+  width: min(100%, 360px);
+  margin: 1rem;
+  padding: 1.5rem;
+  box-sizing: border-box;
+  background: var(--bg-color-primary);
+}
+
+.login-dialog-title {
+  margin: 0 0 1rem;
+}
+
+.login-dialog-error {
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.75rem;
+  color:var(--button-color-danger);
+  background-color: var(--bg-color-danger);
+  font-size: 0.9rem;
+}
+
+.login-dialog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.login-dialog-form label {
+  font-size: 0.9rem;
+  color: var(--text-color-primary);
+}
+
+.login-dialog-form input {
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  color: var(--text-color-primary);
+}
+
+.login-dialog-form button {
+  margin-top: 0.25rem;
+  padding: 0.6rem 1rem;
+  background: var(--button-color);
+  color: var(--text-color-primary);
+  font: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+.login-dialog-form button:hover {
+  text-decoration: underline;
+}
+
+.login-dialog .hidden {
+  display: none;
+}

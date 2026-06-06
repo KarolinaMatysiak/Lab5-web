@@ -1,0 +1,12 @@
+.choose {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.choose-select {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--input-border-color);
+  background-color: var(--bg-color-primary);
+  color: var(--text-color-primary);
+}
